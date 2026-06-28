@@ -1,0 +1,258 @@
+{
+  "keg_01": {
+    "title": "AGENTIF- Benchmarking Instruction Following of Large Language Models in Agentic Scenarios",
+    "nomcp_cites": 19,
+    "mcp_cites": 20,
+    "cite_jaccard": 0.95,
+    "cites_only_nomcp": [],
+    "cites_only_mcp": [
+      [
+        "lambert",
+        "2024"
+      ]
+    ],
+    "nomcp_gold_overlap": 0,
+    "mcp_gold_overlap": 0,
+    "n_corrections": 0,
+    "venue_str_adopted_in_prose": 0,
+    "nomcp_len": 3796,
+    "mcp_len": 3048
+  },
+  "keg_02": {
+    "title": "Agentic Reward Modeling- Integrating Human Preferences with Verifiable Correctness Signals for Reliable Reward Systems",
+    "nomcp_cites": 24,
+    "mcp_cites": 24,
+    "cite_jaccard": 0.85,
+    "cites_only_nomcp": [
+      [
+        "swamy",
+        "2024"
+      ],
+      [
+        "yuan",
+        "2024"
+      ]
+    ],
+    "cites_only_mcp": [
+      [
+        "hui",
+        "2024"
+      ],
+      [
+        "xin",
+        "2024"
+      ]
+    ],
+    "nomcp_gold_overlap": 16,
+    "mcp_gold_overlap": 16,
+    "n_corrections": 1,
+    "venue_str_adopted_in_prose": 0,
+    "nomcp_len": 3890,
+    "mcp_len": 3397
+  },
+  "keg_03": {
+    "title": "Chaining the Evidence- Robust Reinforcement Learning for Deep Search Agents with Citation-Aware Rubric Rewards",
+    "nomcp_cites": 18,
+    "mcp_cites": 18,
+    "cite_jaccard": 1.0,
+    "cites_only_nomcp": [],
+    "cites_only_mcp": [],
+    "nomcp_gold_overlap": 9,
+    "mcp_gold_overlap": 9,
+    "n_corrections": 1,
+    "venue_str_adopted_in_prose": 0,
+    "nomcp_len": 5921,
+    "mcp_len": 3733
+  },
+  "keg_04": {
+    "title": "DeepDive- Advancing Deep Search Agents with Knowledge Graphs and Multi-Turn RL",
+    "nomcp_cites": 17,
+    "mcp_cites": 24,
+    "cite_jaccard": 0.71,
+    "cites_only_nomcp": [],
+    "cites_only_mcp": [
+      [
+        "hou",
+        "2025"
+      ],
+      [
+        "krishna",
+        "2024"
+      ],
+      [
+        "kumar",
+        "2024"
+      ],
+      [
+        "press",
+        "2022"
+      ],
+      [
+        "schick",
+        "2023"
+      ],
+      [
+        "vassoyan",
+        "2025"
+      ],
+      [
+        "yu",
+        "2025"
+      ]
+    ],
+    "nomcp_gold_overlap": 6,
+    "mcp_gold_overlap": 6,
+    "n_corrections": 3,
+    "venue_str_adopted_in_prose": 0,
+    "nomcp_len": 3613,
+    "mcp_len": 3932
+  },
+  "keg_06": {
+    "title": "LongBench- A Bilingual, Multitask Benchmark for Long Context Understanding",
+    "nomcp_cites": 24,
+    "mcp_cites": 25,
+    "cite_jaccard": 0.96,
+    "cites_only_nomcp": [],
+    "cites_only_mcp": [
+      [
+        "bulatov",
+        "2023"
+      ]
+    ],
+    "nomcp_gold_overlap": 12,
+    "mcp_gold_overlap": 13,
+    "n_corrections": 1,
+    "venue_str_adopted_in_prose": 0,
+    "nomcp_len": 2447,
+    "mcp_len": 3428
+  },
+  "keg_07": {
+    "title": "RM-BENCH- BENCHMARKING REWARD MODELS OF LANGUAGE MODELS WITH SUBTLETY AND STYLE",
+    "nomcp_cites": 18,
+    "mcp_cites": 24,
+    "cite_jaccard": 0.68,
+    "cites_only_nomcp": [
+      [
+        "dong",
+        "2024"
+      ]
+    ],
+    "cites_only_mcp": [
+      [
+        "liu",
+        "2023"
+      ],
+      [
+        "liu",
+        "2024"
+      ],
+      [
+        "nakano",
+        "2021"
+      ],
+      [
+        "röttger",
+        "2023"
+      ],
+      [
+        "srivastava",
+        "2022"
+      ],
+      [
+        "suzgun",
+        "2022"
+      ],
+      [
+        "wang",
+        "2023"
+      ]
+    ],
+    "nomcp_gold_overlap": 9,
+    "mcp_gold_overlap": 12,
+    "n_corrections": 3,
+    "venue_str_adopted_in_prose": 0,
+    "nomcp_len": 2637,
+    "mcp_len": 3450
+  },
+  "keg_08": {
+    "title": "SEAKR- Self-aware Knowledge Retrieval for Adaptive Retrieval Augmented Generation",
+    "nomcp_cites": 24,
+    "mcp_cites": 22,
+    "cite_jaccard": 0.7,
+    "cites_only_nomcp": [
+      [
+        "cao",
+        "2023"
+      ],
+      [
+        "huang",
+        "2023"
+      ],
+      [
+        "li",
+        "2022"
+      ],
+      [
+        "zhang",
+        "2024"
+      ],
+      [
+        "zhu",
+        "2023"
+      ]
+    ],
+    "cites_only_mcp": [
+      [
+        "ferguson",
+        "2020"
+      ],
+      [
+        "ho",
+        "2020"
+      ],
+      [
+        "liu",
+        "2020"
+      ]
+    ],
+    "nomcp_gold_overlap": 16,
+    "mcp_gold_overlap": 13,
+    "n_corrections": 0,
+    "venue_str_adopted_in_prose": 0,
+    "nomcp_len": 3354,
+    "mcp_len": 5798
+  },
+  "keg_09": {
+    "title": "Simulating Classroom Education with LLM-Empowered Agents",
+    "nomcp_cites": 21,
+    "mcp_cites": 21,
+    "cite_jaccard": 1.0,
+    "cites_only_nomcp": [],
+    "cites_only_mcp": [],
+    "nomcp_gold_overlap": 8,
+    "mcp_gold_overlap": 8,
+    "n_corrections": 2,
+    "venue_str_adopted_in_prose": 0,
+    "nomcp_len": 3593,
+    "mcp_len": 3370
+  },
+  "keg_10": {
+    "title": "WHEN DOES IN-CONTEXT LEARNING FALL SHORT AND WHY? A STUDY ON Specification-Heavy TASKS",
+    "nomcp_cites": 20,
+    "mcp_cites": 19,
+    "cite_jaccard": 0.95,
+    "cites_only_nomcp": [
+      [
+        "zhuang",
+        "2023"
+      ]
+    ],
+    "cites_only_mcp": [],
+    "nomcp_gold_overlap": 10,
+    "mcp_gold_overlap": 9,
+    "n_corrections": 0,
+    "venue_str_adopted_in_prose": 0,
+    "nomcp_len": 5910,
+    "mcp_len": 7551
+  }
+}

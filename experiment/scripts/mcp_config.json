@@ -1,0 +1,24 @@
+{
+  "_说明": "把这段合并进 Cursor 的 MCP 配置：全局 ~/.cursor/mcp.json 或项目级 <repo>/.cursor/mcp.json。改完在 Cursor Settings -> MCP 里确认 playwright 已连上（出现绿点和工具列表）。",
+  "_面向学术调研的调参理由": {
+    "--isolated": "用内存隔离 profile，避免多 agent 抢同一持久 profile 冲突；调研无需登录态",
+    "--caps=pdf": "开启 browser_pdf_save，可把 OpenReview/arxiv 论文页直接存 PDF，喂给 paper-download-classify 流程",
+    "--output-dir": "快照/截图/PDF 的落盘目录，统一管理，便于实验留痕",
+    "--snapshot-mode=none": "默认不把整页 accessibility 树塞进 context（省 token）；需要点击/读取时再单独 browser_snapshot",
+    "--image-responses=omit": "学术调研基本不需要看截图，关掉图片响应进一步省 token",
+    "--headless": "批量/无人值守跑 bench 时加上；本地调试观察行为时去掉（headed 更直观）"
+  },
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--isolated",
+        "--caps=pdf",
+        "--snapshot-mode=none",
+        "--image-responses=omit",
+        "--output-dir=./eval/related_work_bench/playwright_mcp_study/mcp/_browser_output"
+      ]
+    }
+  }
+}

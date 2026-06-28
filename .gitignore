@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment / secrets
+.env
+*.env.local
+
+# Data (re-downloadable)
+eval/related_work_bench/data/iclr2026/
+eval/related_work_bench/data/icml2025/
+eval/related_work_bench/data/neurips2025/
+eval/scholargym/data/
+eval/pasa/data/
+data/pasa-dataset/
+
+# Results & logs (re-runnable)
+eval/related_work_bench/results/
+eval/scholargym/results/
+eval/scholargym/logs/
+eval/pasa/results/
+eval/pasa/logs/
+eval/runs/
+eval/reports/
+nohup*.log
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.cursor/
+.vscode/
+
+# Large binaries
+*.pdf
+*.tar.gz
+*.zip
+package-lock.json
+eval/autoresearchbench/results/

@@ -1,0 +1,15 @@
+{
+  "name": "academic-search-eval-runner",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "cursor:baseline": "tsx cursor_sdk_runner.ts --mode baseline --system baseline_cursor",
+    "cursor:tool": "tsx cursor_sdk_runner.ts --mode tool --system academic_search_tool"
+  },
+  "dependencies": {
+    "@cursor/sdk": "latest",
+    "tsx": "latest",
+    "typescript": "latest"
+  },
+  "devDependencies": {}
+}

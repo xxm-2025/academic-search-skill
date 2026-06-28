@@ -1,0 +1,252 @@
+[
+  {
+    "arxiv": "2303.06349",
+    "journal": null,
+    "comment": "30 pages, 9 figures"
+  },
+  {
+    "arxiv": "2201.03533",
+    "journal": null,
+    "comment": "EMNLP 2022"
+  },
+  {
+    "arxiv": "2302.00083",
+    "journal": null,
+    "comment": "Accepted for publication in Transactions of the Association for Computational Linguistics (TACL). pre-MIT Press publication version"
+  },
+  {
+    "arxiv": "2201.11903",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2112.09332",
+    "journal": null,
+    "comment": "32 pages"
+  },
+  {
+    "arxiv": "2203.11171",
+    "journal": null,
+    "comment": "Published at ICLR 2023. V2: added PaLM results; V3: added UL2 results; V4: camera ready version at ICLR 2023"
+  },
+  {
+    "arxiv": "2205.10625",
+    "journal": null,
+    "comment": "ICLR 2023"
+  },
+  {
+    "arxiv": "2204.09890",
+    "journal": null,
+    "comment": "Published in ACL 2022 main conference"
+  },
+  {
+    "arxiv": "2108.12409",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2108.00573",
+    "journal": null,
+    "comment": "Accepted for publication in Transactions of the Association for Computational Linguistics (TACL), 2022"
+  },
+  {
+    "arxiv": "2303.11315",
+    "journal": null,
+    "comment": "Accepted at EMNLP 2023 Findings. Code and data are released at https://github.com/wzhouad/context-faithful-llm"
+  },
+  {
+    "arxiv": "2005.14165",
+    "journal": null,
+    "comment": "40+32 pages"
+  },
+  {
+    "arxiv": "2107.03374",
+    "journal": null,
+    "comment": "corrected typos, added references, added authors, added acknowledgements"
+  },
+  {
+    "arxiv": "2203.08913",
+    "journal": null,
+    "comment": "Published as a conference paper at ICLR 2022 (spotlight)"
+  },
+  {
+    "arxiv": "2208.03299",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2212.10554",
+    "journal": null,
+    "comment": "9 pages"
+  },
+  {
+    "arxiv": "2303.08774",
+    "journal": null,
+    "comment": "100 pages; updated authors list; fixed author names and added citation"
+  },
+  {
+    "arxiv": "2206.04615",
+    "journal": "Transactions on Machine Learning Research, May/2022, https://openreview.net/forum?id=uyTL5Bvosj",
+    "comment": "27 pages, 17 figures + references and appendices, repo: https://github.com/google/BIG-bench"
+  },
+  {
+    "arxiv": "1905.12470",
+    "journal": null,
+    "comment": "Accepted by KDD 2019 Research Track. In Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD'19)"
+  },
+  {
+    "arxiv": "2004.04906",
+    "journal": null,
+    "comment": "EMNLP 2020"
+  },
+  {
+    "arxiv": "2109.09115",
+    "journal": null,
+    "comment": "EMNLP2021"
+  },
+  {
+    "arxiv": "2208.10264",
+    "journal": null,
+    "comment": "Accepted for oral presentation at International Conference on Machine Learning (ICML) 2023"
+  },
+  {
+    "arxiv": "2203.09509",
+    "journal": null,
+    "comment": "Published as a long paper at ACL 2022. Code: https://github.com/microsoft/TOXIGEN"
+  },
+  {
+    "arxiv": "2204.05862",
+    "journal": null,
+    "comment": "Data available at https://github.com/anthropics/hh-rlhf"
+  },
+  {
+    "arxiv": "2210.09261",
+    "journal": null,
+    "comment": "GitHub repository: https://github.com/suzgunmirac/BIG-Bench-Hard"
+  },
+  {
+    "arxiv": "2210.03350",
+    "journal": null,
+    "comment": "To appear at Findings of EMNLP 2023"
+  },
+  {
+    "arxiv": "2302.04761",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2212.08073",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2210.13382",
+    "journal": null,
+    "comment": "ICLR 2023 oral (notable-top-5%): https://openreview.net/forum?id=DeG07_TcZvT ; code: https://github.com/likenneth/othello_world"
+  },
+  {
+    "arxiv": "2302.12192",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2303.03836",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2002.08909",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2207.05221",
+    "journal": null,
+    "comment": "23+17 pages; refs added, typos fixed"
+  },
+  {
+    "arxiv": "2112.09118",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2212.10509",
+    "journal": null,
+    "comment": "ACL'23 Camera Ready"
+  },
+  {
+    "arxiv": "2212.10511",
+    "journal": null,
+    "comment": "ACL 2023; Code and data available at https://github.com/AlexTMallen/adaptive-retrieval"
+  },
+  {
+    "arxiv": "2207.06881",
+    "journal": null,
+    "comment": "36th Conference on Neural Information Processing Systems (NeurIPS 2022)"
+  },
+  {
+    "arxiv": "2303.09752",
+    "journal": null,
+    "comment": "Accepted at EMNLP 2023"
+  },
+  {
+    "arxiv": "2011.07127",
+    "journal": null,
+    "comment": "EMNLP 2020"
+  },
+  {
+    "arxiv": "2010.03759",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2005.11401",
+    "journal": null,
+    "comment": "Accepted at NeurIPS 2020"
+  },
+  {
+    "arxiv": "2202.05262",
+    "journal": null,
+    "comment": "NeurIPS 2022. 35 pages, 30 figures. Code and data at https://rome.baulab.info/"
+  },
+  {
+    "arxiv": "2302.13971",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2203.02155",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2303.03846",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2210.02414",
+    "journal": null,
+    "comment": "Accepted to ICLR 2023"
+  },
+  {
+    "arxiv": "2301.12652",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2112.04426",
+    "journal": null,
+    "comment": "Fix incorrect reported numbers in Table 14"
+  },
+  {
+    "arxiv": "2011.01060",
+    "journal": null,
+    "comment": "Accepted by COLING 2020"
+  },
+  {
+    "arxiv": "2105.03011",
+    "journal": null,
+    "comment": "Accepted at NAACL 2021; Project page: https://allenai.org/project/qasper"
+  }
+]

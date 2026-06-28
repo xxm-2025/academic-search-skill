@@ -1,0 +1,204 @@
+{
+  "keg_01": {
+    "target_arxiv": "2505.16944",
+    "target_venue_evidence": {
+      "value": "[unverified: arXiv lists no venue]",
+      "raw_evidence": null,
+      "source": "arxiv_api_browser:none"
+    },
+    "browser_candidates": [],
+    "cited_by_note": "Google Scholar 'Cited by' over Playwright was captcha-blocked (302 to /sorry/index); S2 forward citations already approximate the full existing citation set (e.g. keg_03 has only 7, being a 2026-01 paper). So the browser yields no cited-by net-new; recorded honestly, nothing fabricated.",
+    "corrections": [],
+    "n_corrections": 0
+  },
+  "keg_02": {
+    "target_arxiv": "2502.19328",
+    "target_venue_evidence": {
+      "value": "[unverified: arXiv lists no venue]",
+      "raw_evidence": null,
+      "source": "arxiv_api_browser:none"
+    },
+    "browser_candidates": [],
+    "cited_by_note": "Google Scholar 'Cited by' over Playwright was captcha-blocked (302 to /sorry/index); S2 forward citations already approximate the full existing citation set (e.g. keg_03 has only 7, being a 2026-01 paper). So the browser yields no cited-by net-new; recorded honestly, nothing fabricated.",
+    "corrections": [
+      {
+        "arxiv": "2310.03716",
+        "title": "A Long Way to Go: Investigating Length Correlations in RLHF",
+        "s2_venue": "arXiv.org",
+        "verified_venue": "COLM 2024",
+        "raw_evidence": "21 pages, 13 figures, Accepted to COLM 2024",
+        "source": "arxiv_api_browser:comment"
+      }
+    ],
+    "n_corrections": 1
+  },
+  "keg_03": {
+    "target_arxiv": "2601.06021",
+    "target_venue_evidence": {
+      "value": "[unverified: arXiv lists no venue]",
+      "raw_evidence": null,
+      "source": "arxiv_api_browser:none"
+    },
+    "browser_candidates": [],
+    "cited_by_note": "Google Scholar 'Cited by' over Playwright was captcha-blocked (302 to /sorry/index); S2 forward citations already approximate the full existing citation set (e.g. keg_03 has only 7, being a 2026-01 paper). So the browser yields no cited-by net-new; recorded honestly, nothing fabricated.",
+    "corrections": [
+      {
+        "arxiv": "2505.10978",
+        "title": "Group-in-Group Policy Optimization for LLM Agent Training",
+        "s2_venue": "arXiv.org",
+        "verified_venue": "NeurIPS 2025",
+        "raw_evidence": "NeurIPS 2025",
+        "source": "arxiv_api_browser:comment"
+      }
+    ],
+    "n_corrections": 1
+  },
+  "keg_04": {
+    "target_arxiv": "2509.10446",
+    "target_venue_evidence": {
+      "value": "[unverified: arXiv lists no venue]",
+      "raw_evidence": null,
+      "source": "arxiv_api_browser:none"
+    },
+    "browser_candidates": [],
+    "cited_by_note": "Google Scholar 'Cited by' over Playwright was captcha-blocked (302 to /sorry/index); S2 forward citations already approximate the full existing citation set (e.g. keg_03 has only 7, being a 2026-01 paper). So the browser yields no cited-by net-new; recorded honestly, nothing fabricated.",
+    "corrections": [
+      {
+        "arxiv": "2506.01062",
+        "title": "SealQA: Raising the Bar for Reasoning in Search-Augmented Language Models",
+        "s2_venue": "arXiv.org",
+        "verified_venue": "ICLR 2026",
+        "raw_evidence": "Camera Ready version for ICLR 2026",
+        "source": "arxiv_api_browser:comment"
+      },
+      {
+        "arxiv": "2504.21776",
+        "title": "WebThinker: Empowering Large Reasoning Models with Deep Research Capability",
+        "s2_venue": "arXiv.org",
+        "verified_venue": "NeurIPS 2025",
+        "raw_evidence": "Accepted by NeurIPS 2025",
+        "source": "arxiv_api_browser:comment"
+      },
+      {
+        "arxiv": "2503.19470",
+        "title": "ReSearch: Learning to Reason with Search for LLMs via Reinforcement Learning",
+        "s2_venue": "arXiv.org",
+        "verified_venue": "NeurIPS 2025",
+        "raw_evidence": "Accepted to NeurIPS 2025",
+        "source": "arxiv_api_browser:comment"
+      }
+    ],
+    "n_corrections": 3
+  },
+  "keg_06": {
+    "target_arxiv": "2308.14508",
+    "target_venue_evidence": {
+      "value": "ACL 2024",
+      "raw_evidence": "ACL 2024",
+      "source": "arxiv_api_browser:comment"
+    },
+    "browser_candidates": [],
+    "cited_by_note": "Google Scholar 'Cited by' over Playwright was captcha-blocked (302 to /sorry/index); S2 forward citations already approximate the full existing citation set (e.g. keg_03 has only 7, being a 2026-01 paper). So the browser yields no cited-by net-new; recorded honestly, nothing fabricated.",
+    "corrections": [
+      {
+        "arxiv": "2206.04615",
+        "title": "Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models",
+        "s2_venue": "arXiv.org",
+        "verified_venue": "TMLR 2022",
+        "raw_evidence": "Transactions on Machine Learning Research, May/2022, https://openreview.net/forum?id=uyTL5Bvosj",
+        "source": "arxiv_api_browser:journal_ref"
+      }
+    ],
+    "n_corrections": 1
+  },
+  "keg_07": {
+    "target_arxiv": "2410.16184",
+    "target_venue_evidence": {
+      "value": "[unverified: arXiv lists no venue]",
+      "raw_evidence": null,
+      "source": "arxiv_api_browser:none"
+    },
+    "browser_candidates": [],
+    "cited_by_note": "Google Scholar 'Cited by' over Playwright was captcha-blocked (302 to /sorry/index); S2 forward citations already approximate the full existing citation set (e.g. keg_03 has only 7, being a 2026-01 paper). So the browser yields no cited-by net-new; recorded honestly, nothing fabricated.",
+    "corrections": [
+      {
+        "arxiv": "2404.04475",
+        "title": "Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators",
+        "s2_venue": "arXiv.org",
+        "verified_venue": "COLM 2024",
+        "raw_evidence": "COLM 2024",
+        "source": "arxiv_api_browser:comment"
+      },
+      {
+        "arxiv": "2310.03716",
+        "title": "A Long Way to Go: Investigating Length Correlations in RLHF",
+        "s2_venue": "arXiv.org",
+        "verified_venue": "COLM 2024",
+        "raw_evidence": "21 pages, 13 figures, Accepted to COLM 2024",
+        "source": "arxiv_api_browser:comment"
+      },
+      {
+        "arxiv": "2206.04615",
+        "title": "Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models",
+        "s2_venue": "arXiv.org",
+        "verified_venue": "TMLR 2022",
+        "raw_evidence": "Transactions on Machine Learning Research, May/2022, https://openreview.net/forum?id=uyTL5Bvosj",
+        "source": "arxiv_api_browser:journal_ref"
+      }
+    ],
+    "n_corrections": 3
+  },
+  "keg_08": {
+    "target_arxiv": "2406.19215",
+    "target_venue_evidence": {
+      "value": "[unverified: arXiv lists no venue]",
+      "raw_evidence": null,
+      "source": "arxiv_api_browser:none"
+    },
+    "browser_candidates": [],
+    "cited_by_note": "Google Scholar 'Cited by' over Playwright was captcha-blocked (302 to /sorry/index); S2 forward citations already approximate the full existing citation set (e.g. keg_03 has only 7, being a 2026-01 paper). So the browser yields no cited-by net-new; recorded honestly, nothing fabricated.",
+    "corrections": [],
+    "n_corrections": 0
+  },
+  "keg_09": {
+    "target_arxiv": "2406.19226",
+    "target_venue_evidence": {
+      "value": "[unverified: arXiv lists no venue]",
+      "raw_evidence": null,
+      "source": "arxiv_api_browser:none"
+    },
+    "browser_candidates": [],
+    "cited_by_note": "Google Scholar 'Cited by' over Playwright was captcha-blocked (302 to /sorry/index); S2 forward citations already approximate the full existing citation set (e.g. keg_03 has only 7, being a 2026-01 paper). So the browser yields no cited-by net-new; recorded honestly, nothing fabricated.",
+    "corrections": [
+      {
+        "arxiv": "2404.06711",
+        "title": "MathVC: An LLM-Simulated Multi-Character Virtual Classroom for Mathematics Education",
+        "s2_venue": "(empty)",
+        "verified_venue": "AAAI 2025",
+        "raw_evidence": "Accepted by AAAI 2025 workshop",
+        "source": "arxiv_api_browser:comment"
+      },
+      {
+        "arxiv": "2310.02124",
+        "title": "Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View",
+        "s2_venue": "arXiv.org",
+        "verified_venue": "ACL 2024",
+        "raw_evidence": "ACL 2024 Main Conference. 64 pages (8 main), 70 figures, 37 tables. Blog: https://www.zjukg.org/project/MachineSoM",
+        "source": "arxiv_api_browser:comment"
+      }
+    ],
+    "n_corrections": 2
+  },
+  "keg_10": {
+    "target_arxiv": "2311.08993",
+    "target_venue_evidence": {
+      "value": "[unverified: arXiv lists no venue]",
+      "raw_evidence": null,
+      "source": "arxiv_api_browser:none"
+    },
+    "browser_candidates": [],
+    "cited_by_note": "Google Scholar 'Cited by' over Playwright was captcha-blocked (302 to /sorry/index); S2 forward citations already approximate the full existing citation set (e.g. keg_03 has only 7, being a 2026-01 paper). So the browser yields no cited-by net-new; recorded honestly, nothing fabricated.",
+    "corrections": [],
+    "n_corrections": 0
+  }
+}

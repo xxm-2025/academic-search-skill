@@ -1,0 +1,252 @@
+[
+  {
+    "arxiv": "2405.16908",
+    "journal": null,
+    "comment": "To appear in EMNLP 2024 (main conference)"
+  },
+  {
+    "arxiv": "2410.16256",
+    "journal": null,
+    "comment": "Technical Report, Code and Models: https://github.com/open-compass/CompassJudger"
+  },
+  {
+    "arxiv": "2406.08673",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2410.00847",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2408.00724",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2503.05592",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2502.06533",
+    "journal": null,
+    "comment": "11 pages, 6 figures, 5 tables. Accepted for publication in the Findings of the North American Chapter of the Association for Computational Linguistics (NAACL) 2025"
+  },
+  {
+    "arxiv": "2407.21787",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2411.15124",
+    "journal": null,
+    "comment": "Added Tulu 3 405B results and additional analyses"
+  },
+  {
+    "arxiv": "2407.21783",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2410.21276",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2406.12793",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2412.15204",
+    "journal": null,
+    "comment": "26 pages, 13 figures"
+  },
+  {
+    "arxiv": "2411.04991",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2409.12941",
+    "journal": null,
+    "comment": "Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL), 2025"
+  },
+  {
+    "arxiv": "2503.06580",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2501.03936",
+    "journal": null,
+    "comment": "8 pages, 23 figures, see https://github.com/icip-cas/PPTAgent for details"
+  },
+  {
+    "arxiv": "2408.01122",
+    "journal": null,
+    "comment": "15 pages, 10 figures"
+  },
+  {
+    "arxiv": "2501.11651",
+    "journal": null,
+    "comment": "Accepted to ICML 2025"
+  },
+  {
+    "arxiv": "2406.09279",
+    "journal": null,
+    "comment": "Neurips 2024 camera-ready"
+  },
+  {
+    "arxiv": "2406.12845",
+    "journal": null,
+    "comment": "Technical report v1. Code and model are released at https://github.com/RLHFlow/RLHF-Reward-Modeling/"
+  },
+  {
+    "arxiv": "2409.12917",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2411.16646",
+    "journal": "NAACL 2025",
+    "comment": "Accepted to NAACL 2025 (Main Conference)"
+  },
+  {
+    "arxiv": "2410.18451",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2410.15553",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2502.19166",
+    "journal": null,
+    "comment": "Accepted as an ACL 2025 Industry Track paper (15 pages)"
+  },
+  {
+    "arxiv": "2406.11704",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2410.12784",
+    "journal": null,
+    "comment": "Published as a conference paper at ICLR 2025"
+  },
+  {
+    "arxiv": "2406.01574",
+    "journal": null,
+    "comment": "This version has been accepted and published at NeurIPS 2024 Track Datasets and Benchmarks (Spotlight)"
+  },
+  {
+    "arxiv": "2501.12948",
+    "journal": "Nature volume 645, pages 633-638 (2025)",
+    "comment": null
+  },
+  {
+    "arxiv": "2411.01111",
+    "journal": null,
+    "comment": "Accepted at Neurips 2024"
+  },
+  {
+    "arxiv": "2405.07863",
+    "journal": null,
+    "comment": "Published in Transactions on Machine Learning Research (09/2024)"
+  },
+  {
+    "arxiv": "2408.10943",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2409.10164",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2408.15240",
+    "journal": null,
+    "comment": "ICLR 2025"
+  },
+  {
+    "arxiv": "2412.15115",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2409.12186",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2408.03314",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2405.14333",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2501.05366",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2503.09516",
+    "journal": null,
+    "comment": "31 pages"
+  },
+  {
+    "arxiv": "2406.10216",
+    "journal": null,
+    "comment": "NeurIPS 2024"
+  },
+  {
+    "arxiv": "2410.16184",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2407.06551",
+    "journal": null,
+    "comment": "EMNLP2024 Findings"
+  },
+  {
+    "arxiv": "2409.17819",
+    "journal": null,
+    "comment": "EMNLP 2024 Findings"
+  },
+  {
+    "arxiv": "2407.03978",
+    "journal": null,
+    "comment": "NeurIPS 2024 Datasets and Benchmarks Track"
+  },
+  {
+    "arxiv": "2410.24175",
+    "journal": null,
+    "comment": "14 pages, 6 figures"
+  },
+  {
+    "arxiv": "2412.18925",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2409.11704",
+    "journal": null,
+    "comment": "Working in progress"
+  },
+  {
+    "arxiv": "2411.18279",
+    "journal": null,
+    "comment": "The collection of papers reviewed in this survey will be hosted and regularly updated on the GitHub repository: https://github.com/vyokky/LLM-Brained-GUI-Agents-Survey Additionally, a searchable webpage is available at https://aka.ms/gui-agent for easier access and exploration"
+  }
+]

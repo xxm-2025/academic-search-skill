@@ -1,0 +1,252 @@
+[
+  {
+    "arxiv": "2308.01263",
+    "journal": null,
+    "comment": "Accepted at NAACL 2024 (Main Conference)"
+  },
+  {
+    "arxiv": "2307.03172",
+    "journal": null,
+    "comment": "18 pages, 16 figures. Accepted for publication in Transactions of the Association for Computational Linguistics (TACL), 2023"
+  },
+  {
+    "arxiv": "2308.05935",
+    "journal": null,
+    "comment": "7 pages, 3 figures, Accepted by CIKM 23"
+  },
+  {
+    "arxiv": "2306.01693",
+    "journal": null,
+    "comment": "NeurIPS 2023 camera-ready"
+  },
+  {
+    "arxiv": "2305.16300",
+    "journal": null,
+    "comment": "Published as a conference paper at NeurIPS 2023 - 37th Conference on Neural Information Processing Systems"
+  },
+  {
+    "arxiv": "2306.04181",
+    "journal": null,
+    "comment": "NeurIPS 2023 Datasets and Benchmarks"
+  },
+  {
+    "arxiv": "2304.02182",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2305.13299",
+    "journal": null,
+    "comment": "ACL 2023"
+  },
+  {
+    "arxiv": "2305.13304",
+    "journal": null,
+    "comment": "Under review"
+  },
+  {
+    "arxiv": "2304.13734",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2305.14795",
+    "journal": null,
+    "comment": "EMNLP 2023. Our code and datasets are available at https://github.com/princeton-nlp/MQuAKE"
+  },
+  {
+    "arxiv": "2305.14450",
+    "journal": null,
+    "comment": "52 pages, Version 2.0; This article has an original arxiv version entitled \"Is Information Extraction Solved by ChatGPT? An Analysis of Performance, Evaluation Criteria, Robustness and Errors'', whose url link is arXiv:2305.14450v1"
+  },
+  {
+    "arxiv": "2303.17760",
+    "journal": null,
+    "comment": "Accepted at NeurIPS'2023, 77 pages, project website: https://www.camel-ai.org, github repository: https://github.com/camel-ai/camel"
+  },
+  {
+    "arxiv": "2303.17568",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2305.10403",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2307.09288",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2306.06331",
+    "journal": null,
+    "comment": "17 pages, 14 images"
+  },
+  {
+    "arxiv": "2307.12856",
+    "journal": null,
+    "comment": "Accepted to ICLR 2024 (Oral)"
+  },
+  {
+    "arxiv": "2308.00675",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2305.01555",
+    "journal": null,
+    "comment": "SustaiNLP Workshop@ACL 2023"
+  },
+  {
+    "arxiv": "2305.20050",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2306.03091",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2305.13300",
+    "journal": null,
+    "comment": "ICLR 2024 (Spotlight)"
+  },
+  {
+    "arxiv": "2306.15595",
+    "journal": null,
+    "comment": "Fix template issues"
+  },
+  {
+    "arxiv": "2304.03439",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2306.15895",
+    "journal": "NeurIPS 2023",
+    "comment": "Accepted to NeurIPS 2023 (Datasets and Benchmarks Track)"
+  },
+  {
+    "arxiv": "2305.14288",
+    "journal": null,
+    "comment": "EMNLP 2023 Main Conference"
+  },
+  {
+    "arxiv": "2305.14196",
+    "journal": null,
+    "comment": "Findings of EMNLP 2023"
+  },
+  {
+    "arxiv": "2306.02561",
+    "journal": null,
+    "comment": "Accepted to ACL 2023 (main conference); Project website: https://yuchenlin.xyz/LLM-Blender/ V3 update: fix a few typos and update a few citations; V2 update: The experiments on summarization, translation, and constrained generation tasks in the prior version have been moved to the appendix"
+  },
+  {
+    "arxiv": "2305.09731",
+    "journal": null,
+    "comment": "Accepted to Findings of ACL 2023; The code is available at https://github.com/princeton-nlp/WhatICLLearns"
+  },
+  {
+    "arxiv": "2306.09296",
+    "journal": null,
+    "comment": "Accepted by ICLR 2024"
+  },
+  {
+    "arxiv": "2307.10169",
+    "journal": null,
+    "comment": "72 pages. v01. Work in progress. Feedback and comments are highly appreciated!"
+  },
+  {
+    "arxiv": "2305.18290",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2307.11088",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2304.09842",
+    "journal": null,
+    "comment": "32 pages, 10 figures, 24 tables. Accepted to NeurIPS 2023"
+  },
+  {
+    "arxiv": "2306.05499",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2306.14893",
+    "journal": null,
+    "comment": "ICML 2023"
+  },
+  {
+    "arxiv": "2307.02486",
+    "journal": null,
+    "comment": "Work in progress"
+  },
+  {
+    "arxiv": "2304.06767",
+    "journal": null,
+    "comment": "29 pages, 12 figures, Published in Transactions on Machine Learning Research (TMLR)"
+  },
+  {
+    "arxiv": "2305.01210",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2304.03442",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2306.10512",
+    "journal": null,
+    "comment": "Accepted by ICML 2025"
+  },
+  {
+    "arxiv": "2306.05685",
+    "journal": null,
+    "comment": "NeurIPS 2023 Datasets and Benchmarks Track"
+  },
+  {
+    "arxiv": "2305.03047",
+    "journal": null,
+    "comment": "Accepted at NeurIPS 2023 (Spotlight). Project page: https://github.com/IBM/Dromedary"
+  },
+  {
+    "arxiv": "2303.12712",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2304.11062",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2304.11633",
+    "journal": null,
+    "comment": null
+  },
+  {
+    "arxiv": "2304.05376",
+    "journal": null,
+    "comment": "Experimental results"
+  },
+  {
+    "arxiv": "2305.13272",
+    "journal": null,
+    "comment": "Paper accepted at EMNLP 2023"
+  },
+  {
+    "arxiv": "2305.05280",
+    "journal": null,
+    "comment": "Findings of ACL 2023 (long paper). GitHub: https://github.com/hahahawu/VCSum"
+  }
+]
